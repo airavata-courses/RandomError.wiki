@@ -7,8 +7,8 @@ The functionalities of this application are build using microservices in a distr
 
 ## **Languages used:**
 
-1.Java <br>
-* Install jdk from http://www.oracle.com/technetwork/java/javase/overview/index.html.<br>
+1.Java 
+* Install jdk from http://www.oracle.com/technetwork/java/javase/overview/index.html.
 
 2.Python 
 * Download python.org and download the latest version<br>

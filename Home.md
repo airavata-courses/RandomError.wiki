@@ -8,6 +8,7 @@ The functionalities of this application are build using microservices in a distr
 **System Architecture**
 ***
 
+
 ![System Architecture](https://github.com/airavata-courses/RandomError/blob/assn1/plots/ArchitechtureDiagram.png)
 
 Our System consists of four microservices - User Management, Session Management, Data Retrieval, and Data Modelling.

@@ -6,6 +6,8 @@ The aim of this project is to develop a **Weather Prediction** application based
 The functionalities of this application are build using microservices in a distributed environment.
 
 **System Architecture**
+***
+
 ![System Architecture](https://github.com/airavata-courses/RandomError/blob/assn1/plots/ArchitechtureDiagram.png)
 
 Our System consists of four microservices - User Management, Session Management, Data Retrieval, and Data Modelling.

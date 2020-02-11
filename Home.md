@@ -21,7 +21,16 @@ On navigating to the "Search Radar Data" page, the user entered parameters are s
 
 On navigating to the "Get History" page, the user can enter the start and the end timestamps to get the history. The user entered parameters and send them to the session management service through the message broker. The Session Management service retrieves the data from the Database and sends the retrieved data back to the API through a message broker. The data received from the API is then displayed on to the UI.
 
-
+## **Example Radar Ids you can search:**
+KABR, KABX, KAKQ, KAMA, KAMX, KAPX, KARX, KATX
+,KBBX
+,KBGM	
+,KBHX	
+,KBIS	
+,KBLX	
+,KBMX	
+,KBOX	
+,KBRO
 ## **Languages used:**
 
 1.Java 

@@ -23,7 +23,7 @@ On navigating to the "Get History" page, the user can enter the start and the en
 
 ## **Example Radar Ids you can search:**
 KABR, KABX, KAKQ, KAMA, KAMX, KAPX, KARX, KATX, KBBX ,KBGM, KBHX, KBIS, KBLX, KBMX, KBOX, KBRO
-For more radars visit <a href:"https://s3.amazonaws.com/noaa-nexrad-level2/index.html">https://s3.amazonaws.com/noaa-nexrad-level2/index.html</a>
+For more radars visit https://s3.amazonaws.com/noaa-nexrad-level2/index.html
 ## **Languages used:**
 
 1.Java 

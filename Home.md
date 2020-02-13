@@ -39,6 +39,8 @@ For more radars visit https://s3.amazonaws.com/noaa-nexrad-level2/index.html
 * Verify installation -> Open the command prompt/terminal and type the following<br>
       node -v or npm -v <br>
       It should display the installed version.<br>
+## **Result**
+The final result will be saved in plots folder which is in the root directory of the repository.
 
 ## **Team Members:**
 

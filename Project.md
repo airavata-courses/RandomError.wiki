@@ -9,3 +9,12 @@ We are planning on using a service mesh to implement load balancing and Blue-Gre
 In the first phase we plan to spend some time researching about Istio and LinkerD. Once we have finalized a software, we will implement and test blue-green deployment.
 ## Phase 2
 In the last phase we plan to implement load balancing and perform some JMeter testing.
+
+# Extra Communication Links
+* https://linkerd.io/2/overview/
+* https://istio.io/docs/concepts/what-is-istio/
+* https://martinfowler.com/bliki/BlueGreenDeployment.html
+* https://blog.getambassador.io/cloud-native-patterns-canary-release-1cb8f82d371a
+* https://www.nginx.com/resources/glossary/load-balancing/
+* https://blog.christianposta.com/deploy/blue-green-deployments-a-b-testing-and-canary-releases/
+

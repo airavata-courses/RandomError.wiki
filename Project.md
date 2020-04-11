@@ -5,7 +5,7 @@ Our current project has a few issues. Every time we make any minor changes to th
 We are planning on using a service mesh to implement load balancing and Blue-Green Deployment technique to reduce application downtime and increase the fault tolerance of the system by allowing safe and efficient roll back if there are any issues in the new release. The aim of the service mesh includes load balancing, authorization, and authentication, load balancing. In order to accomplish this, we have shortlisted two service mesh architectures - Istio and LinkerD. We will finalize one of these service meshes by preparing the use-case for our system and selecting the one which suits best for our system.
 
 # Implementation plan
-## Phase 3
+## Phase 1
 First we will focus on fixing the existing bugs and also design the use-cases for our system. Based upon the use-cases design, we will select the service mesh which suits best for our system and finalize the system architecture.
 ## Phase 2
 In the first phase we plan to spend some time researching about Istio and LinkerD. Once we have finalized a software, we will implement and test blue-green deployment.

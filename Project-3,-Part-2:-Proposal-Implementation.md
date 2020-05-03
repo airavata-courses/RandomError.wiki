@@ -34,7 +34,7 @@ One of the issues we were facing with our existing system from Project2 was long
 We always have one version of the application which live and running properly, then we deploy an updated version of the application. While this new version is being deployed the old version of the application is still up and running, therefore the end user can continue using the website without any trouble. Once the new version of the application is deployed we then shift a small percentage of the traffic to the new version of the website. This will allow us to test the application on the production environment by exposing it to only a small percentage(20%) of users. Once we are confident that the new version is running perfectly and there are no major issues we shift all of the traffic to the new version of the service. If incase we face any issues with the new version we can easily route the traffic back to the previous version and safely roll out the new version of the application.
 Thus eliminating long downtimes and reducing the risk of losing users due to website crashes. 
 
-###LoadBalancing:
+### LoadBalancing:
 In Project 2 Load Balancing was handled by the Kubernetes. We wanted to see for ourselves why people prefer using services meshes over Kubernetes to handle load balancing. This also helped us understand how load balancing actually works as we saw the flow of the traffic using Kiali. 
 
 # Implementation

@@ -17,7 +17,7 @@ Phase 3: We implemented JMeter testing.
 Issues:
 1. Test Load Balancing using JMETER (after implementing istio)
 
-# Methodology
+# Methodology:
 
 # Implementation
 

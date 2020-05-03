@@ -18,7 +18,7 @@ Issues:
 2. implement LoadBalancing: https://github.com/airavata-courses/RandomError/issues/98
 
 
-## Phase 3: We implemented JMeter testing.
+## Phase 3: JMeter testing.
 Issues:
 1. Test Load Balancing using JMETER (after implementing istio): https://github.com/airavata-courses/RandomError/issues/99
 

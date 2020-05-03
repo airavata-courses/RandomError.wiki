@@ -68,17 +68,19 @@ In Project 2 Load Balancing was handled by the Kubernetes. We wanted to see for 
 
 # Evaluation: 
 To test out the system you can just open http://149.165.170.111:30127 url in multiple tabs. You will notice that the versions changes in the tabs according to the defined routing rules. 
+
 We have also implemented JMeter testing to check the throughput after load balancing and have noticed a considerable improvement.
+The following graphs show how the throughput increased due to load balancing.
 
 # Conclusions and Outcomes:
 Implementing Blue-Green deployment has reduced the problems faced by users due to new or faulty deployments, by reducing the application downtime and enabling quick and easy rollout of faulty versions. From JMeter testing, it can be concluded that the throughput of the system increased significantly. 
 
-#Team Member Contributions:
-##Bhakti
-##Sairaj
+# Team Member Contributions:
+## Bhakti
+## Sairaj
 
-##Ashlesha Shinde:(adshinde@iu.edu)
-###Tasks performed with git commits.: 
+## Ashlesha Shinde:(adshinde@iu.edu)
+### Tasks performed with git commits.: 
 #### Install Istio:
 Issue: https://github.com/airavata-courses/RandomError/issues/72
 

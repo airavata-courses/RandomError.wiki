@@ -3,33 +3,139 @@ In our existing system, the entire is deployed which increases the downtime for 
 We did the JMeter testing as well and observed that the system throughput increased significantly.
 
 # Problem Statement Development:
-
-Phase 1: In Phase 1, we fixed the existing bugs (Displaying the plots on the UI and displaying the session result) and finalized with Istio.
+## Phase 1: Fixing existing bugs and Installing Istio and LinkerD
 Issues:
-1. A suggestion to display plots to the UI
-2. Session management unable to retrieve data
+1. display plots to the UI: https://github.com/airavata-courses/RandomError/issues/69
+2. Session management retrieve data takes time to reflect:https://github.com/airavata-courses/RandomError/issues/79
+3.install Istio: https://github.com/airavata-courses/RandomError/issues/72
+4. install LinkerD: https://github.com/airavata-courses/RandomError/issues/105
 
-Phase 2: In Phase 2, we implemented and tested Green-Blue deployment with Istio.
+
+## Phase 2: 
+In Phase 2, we implemented Blue-Green deployment and load balancing with Istio.
 Issues:
-1. implement blue green deployment
+1. implement blue-green deployment: https://github.com/airavata-courses/RandomError/issues/45
+2. implement LoadBalancing: https://github.com/airavata-courses/RandomError/issues/98
 
-Phase 3: We implemented JMeter testing.
+
+## Phase 3: We implemented JMeter testing.
 Issues:
-1. Test Load Balancing using JMETER (after implementing istio)
+1. Test Load Balancing using JMETER (after implementing istio): https://github.com/airavata-courses/RandomError/issues/99
 
-# Methodology:
+# Methodology and Implementation:
+## Phase 1:
+We started with fixing some existing issues in the services like displaying the result radar data that was saved in the Kubernetes pods on the ui and fixed the inconsistencies in the data retrieved by the session management service.
+We then installed Istio and LinkerD.
+We faced some issues during the installation of LinkerD, to be specific there were issues in the deployment of service pods and sidecar proxies of LinkerD, thus we decided to go ahead with Istio.
+
+## Phase 2
+In Phase 2, we implemented Blue-Green deployment and load balancing with Istio.
+### Blue-Green deployment: 
+One of the issues we were facing with our existing system from Project2 was long downtimes. There were time during the peer review when we would deploy a new code because of which system would shut down to deploy the new code and the peer reviewer would not be able to access the application for sometime, this often misled the reviews in thinking that the system went down because the service they were testing was faulty or our Kubernetes set our was faulty(eg:.https://github.com/airavata-courses/RandomError/issues/58). To solve this issue we have used canary deployment and blue green deployment. 
+We always have one version of the application which live and running properly, then we deploy an updated version of the application. While this new version is being deployed the old version of the application is still up and running, therefore the end user can continue using the website without any trouble. Once the new version of the application is deployed we then shift a small percentage of the traffic to the new version of the website. This will allow us to test the application on the production environment by exposing it to only a small percentage(20%) of users. Once we are confident that the new version is running perfectly and there are no major issues we shift all of the traffic to the new version of the service. If incase we face any issues with the new version we can easily route the traffic back to the previous version and safely roll out the new version of the application.
+Thus eliminating long downtimes and reducing the risk of losing users due to website crashes. 
+
 
 # Implementation
-
-Implementation of Istio:
+## Phase 1:
+### Installation of Istio:
 1. Install Istio
-2. Deploying new version after each modification
-3. Configuring Blue/Green Deployment
+2. Deploy istio sidecars
+3. Set up Kiali
+4. Install Istioctl
 
-Implementation of LinkerD:
+### Installation of LinkerD:
 1. Install LinkerD onto the cluster
 2. Install config and control-plane.
 3. Apply YAML files and perform injection.
 
+## Phase 2:
+### Blue-Green Deployment:
+1. Create and set up a standard for versioning services deployments.
+2. Change docker-compose file, Jenkinsfile and config.yaml files of each service to incorporate versions.
+3. Create Istio gateways to manage routing to different versions of each service.
+4. Create DestinationRules for the gateways.
+5. Create VirtualServiceRules for the gateways.
+6. Deploy multiple versions of a service.
+7. Route traffic between the versions using the Istio gateway.
+
+### LoadBalancing:
+1. Create a gateway to handle load balancing.
+2. Create destination rules with load balancing specifications for the gateway.
+3. Set Istio INGRESS_HOST and INGERSS_PORT.
+4. Update the the service type to LoadBalancer.
+
+# Evaluation: 
+To test out the system you can just open http://149.165.170.111:30127 url in multiple tabs. You will notice that the versions changes in the tabs according to the defined routing rules. 
+We have also implemented JMeter testing to check the throughput after load balancing and have noticed a considerable improvement.
+
 # Conclusions and Outcomes:
-Implementing Green/Blue deployment decreased the downtime of the system. From JMeter testing, it can be concluded that the throughput of the system increased significantly. 
+Implementing Blue-Green deployment has reduced the problems faced by users due to new or faulty deployments, by reducing the application downtime and enabling quick and easy rollout of faulty versions. From JMeter testing, it can be concluded that the throughput of the system increased significantly. 
+
+#Team Member Contributions:
+##Bhakti
+##Sairaj
+
+##Ashlesha Shinde:(adshinde@iu.edu)
+###Tasks performed with git commits.: 
+#### Install Istio:
+Issue: https://github.com/airavata-courses/RandomError/issues/72
+
+#### Blue-Green Deployment: 
+Issue: https://github.com/airavata-courses/RandomError/issues/45
+1. Created and set up a standard for versioning services deployments. 
+https://github.com/airavata-courses/RandomError/commit/c8697977c2f04e0d3016b17b02a796c2ee6e6931
+https://github.com/airavata-courses/RandomError/commit/d7633d9990eb057a616e4c274e0ef954c25ccdf6
+https://github.com/airavata-courses/RandomError/commit/680dc6750adc461c8fab59247e3bb6b7f1729834
+
+2. Change docker-compose file, Jenkinsfile and config.yaml files of each service to incorporate versions.
+https://github.com/airavata-courses/RandomError/commit/87b9762e1871bc8111783ba8d21411b20c256135
+https://github.com/airavata-courses/RandomError/commit/31037aedada19b9288e59251a1e1cf12ba418910
+https://github.com/airavata-courses/RandomError/commit/da87a670e9afb8aa2d24b95ac6f88568cf63f4ae
+https://github.com/airavata-courses/RandomError/commit/d7633d9990eb057a616e4c274e0ef954c25ccdf6
+https://github.com/airavata-courses/RandomError/commit/ceb82f4e4ccd71baeb4f8a037b9d8d4285479df8
+https://github.com/airavata-courses/RandomError/commit/e73a8b53c976744b8b6aaa2d7134d7ecda5a8197
+https://github.com/airavata-courses/RandomError/commit/ceb82f4e4ccd71baeb4f8a037b9d8d4285479df8
+https://github.com/airavata-courses/RandomError/commit/fdc31c7512ed5d53c3bb41dc7c5377f219af35d8
+
+3. Created Istio gateways to manage routing to different versions of each service.
+https://github.com/airavata-courses/RandomError/commit/97cc7f390076f505b593ff17ca28c1c60b6fdbbf
+
+4. Created DestinationRules for the gateways.
+https://github.com/airavata-courses/RandomError/commit/97cc7f390076f505b593ff17ca28c1c60b6fdbbf
+
+5. Created VirtualServiceRules for the gateways.
+https://github.com/airavata-courses/RandomError/commit/97cc7f390076f505b593ff17ca28c1c60b6fdbbf
+
+6. Deployed multiple versions of a service.
+https://github.com/airavata-courses/RandomError/commit/a41a78e3472486a50259b2c459662c79925771e1
+https://github.com/airavata-courses/RandomError/commit/3bf5666a4525c01e05fb4cbfa42bfa6eba0345ef
+https://github.com/airavata-courses/RandomError/commit/60c9d9c6a4bbe2fb2e2d6d0ce0f5d40ebb744943
+https://github.com/airavata-courses/RandomError/commit/072a99572861b4ae5276cfc69ae6d1cddd13aa48
+https://github.com/airavata-courses/RandomError/commit/86031401ad276184f1c52b9598bf14dc61fdd9f8
+https://github.com/airavata-courses/RandomError/commit/37b10641ec5173c146a4434f4052f775197fe0c1
+
+7. Routed traffic between the versions using the Istio gateway.
+kubectl apply -f app-gateway.yaml
+
+8. Tested Blue-Green Deployment. 
+https://github.com/airavata-courses/RandomError/commit/4f8e7dd456da2b0b5aa1276f6b0be97518ab52d9
+https://github.com/airavata-courses/RandomError/commit/5c1c95f489862d1bb586814a36342a0744008118
+https://github.com/airavata-courses/RandomError/commit/8690444a690d6442c6b83296a274323c4ab59f15
+
+####LoadBalancing: 
+Issue: https://github.com/airavata-courses/RandomError/issues/98
+1. Create a gateway to handle load balancing.
+https://github.com/airavata-courses/RandomError/commit/d87aa6709a80f9d59387c7ebce004f33aef20d0a
+
+2. Create destination rules with load balancing specifications for the gateway.
+https://github.com/airavata-courses/RandomError/commit/d87aa6709a80f9d59387c7ebce004f33aef20d0a
+
+3. Set Istio INGRESS_HOST and INGERSS_PORT.
+export INGRESS_HOST=149.165.170.111
+export INGRESS_PORT=$(kubectl -n istio-system get service istio-ingressgateway -o jsonpath='{.spec.ports[?(@.name=="http2")].nodePort}')
+
+4. Update the the service type to LoadBalancer.
+https://github.com/airavata-courses/RandomError/commit/f988a4762b4c31aaa8169ec7c747d0d8d85d4399
+
+

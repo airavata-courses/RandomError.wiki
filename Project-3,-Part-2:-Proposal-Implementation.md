@@ -12,7 +12,6 @@ Issues:
 
 
 ## Phase 2: Implementing Blue-Green Deployment and Load Balancing.
-In Phase 2, we implemented Blue-Green deployment and load balancing with Istio.
 Issues:
 1. implement blue-green deployment: https://github.com/airavata-courses/RandomError/issues/45
 2. implement LoadBalancing: https://github.com/airavata-courses/RandomError/issues/98

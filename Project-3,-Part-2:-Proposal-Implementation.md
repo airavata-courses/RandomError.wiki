@@ -31,5 +31,5 @@ Implementation of LinkerD:
 2. Install config and control-plane.
 3. Apply YAML files and perform injection.
 
-#Conclusions and Outcomes:
+# Conclusions and Outcomes:
 Implementing Green/Blue deployment decreased the downtime of the system. From JMeter testing, it can be concluded that the throughput of the system increased significantly. 

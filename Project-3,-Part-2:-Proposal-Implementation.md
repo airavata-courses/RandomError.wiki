@@ -3,7 +3,7 @@ In our existing system, the entire is deployed which increases the downtime for 
 We did the JMeter testing as well and observed that the system throughput increased significantly.
 
 # Problem Statement Development:
-## Phase 1: Fixing existing bugs and Installing Istio and LinkerD
+## Phase 1: Installing Istio and LinkerD
 Issues:
 1. display plots to the UI: https://github.com/airavata-courses/RandomError/issues/69
 2. Session management retrieve data takes time to reflect:https://github.com/airavata-courses/RandomError/issues/79
@@ -11,7 +11,7 @@ Issues:
 4. install LinkerD: https://github.com/airavata-courses/RandomError/issues/105
 
 
-## Phase 2: 
+## Phase 2: Implementing Blue-Green Deployment and Load Balancing.
 In Phase 2, we implemented Blue-Green deployment and load balancing with Istio.
 Issues:
 1. implement blue-green deployment: https://github.com/airavata-courses/RandomError/issues/45
@@ -35,6 +35,8 @@ One of the issues we were facing with our existing system from Project2 was long
 We always have one version of the application which live and running properly, then we deploy an updated version of the application. While this new version is being deployed the old version of the application is still up and running, therefore the end user can continue using the website without any trouble. Once the new version of the application is deployed we then shift a small percentage of the traffic to the new version of the website. This will allow us to test the application on the production environment by exposing it to only a small percentage(20%) of users. Once we are confident that the new version is running perfectly and there are no major issues we shift all of the traffic to the new version of the service. If incase we face any issues with the new version we can easily route the traffic back to the previous version and safely roll out the new version of the application.
 Thus eliminating long downtimes and reducing the risk of losing users due to website crashes. 
 
+###LoadBalancing:
+In Project 2 Load Balancing was handled by the Kubernetes. We wanted to see for ourselves why people prefer using services meshes over Kubernetes to handle load balancing. This also helped us understand how load balancing actually works as we saw the flow of the traffic using Kiali. 
 
 # Implementation
 ## Phase 1:

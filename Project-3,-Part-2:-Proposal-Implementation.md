@@ -123,7 +123,7 @@ https://github.com/airavata-courses/RandomError/commit/41f7daa7c0c668b76017551fc
 https://github.com/airavata-courses/RandomError/commit/213b5ec4d4511efcdfb7a53303dd2779222c66fd
 
 9. Inject YAML files for LinkerD on kube master
-Steps:
+Steps:<br/>
 kubectl get deploy/ui-api-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
 kubectl get deploy/ui-api-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
 kubectl get deploy/data-modeling-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
@@ -137,12 +137,12 @@ kubectl get deploy/session-retrieve-deployment-l0.2 -o yaml | linkerd inject - \
 kubectl get deploy/usermanagement-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
 kubectl get deploy/usermanagement-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
 
-10. Install Control Plane for LinkerD on kube master
+10. Install Control Plane for LinkerD on kube master<br/>
 Steps: linkerd install config | kubectl apply -f -
 
 11. Install ConfigMap for LinkerD on kube master
-https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293
-Apply the YAML file on kube master
+https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293<br/>
+Apply the YAML file on kube master<br/>
 https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
 
 ## Sairaj

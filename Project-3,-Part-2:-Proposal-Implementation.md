@@ -72,11 +72,11 @@ To test out the system you can just open http://149.165.170.111:30127 url in mul
 We have also implemented JMeter testing to check the throughput after load balancing and have noticed a considerable improvement.
 The following graphs show how the throughput increased due to load balancing.
 ![Phase 2 (Before Istio with Load Balancing): JMeter Result for 1000 users 3 Replicas, Throughput: 371.577/min](https://github.com/airavata-courses/RandomError/blob/blue-deployment/Graph-1000.PNG)
-**Phase 2 (Before Istio with Load Balancing):** JMeter Result for 1000 users 3 Replicas.
+**Phase 2 (Before Istio with Load Balancing):** JMeter Result for 1000 users 3 Replicas.\
 Throughput: 371.577/min
 
 ![Phase 3 (Istio with Load Balancing): JMeter Result for 1000 users 3 Replicas, Throughput: 8800.235/min ](https://github.com/airavata-courses/RandomError/blob/blue-deployment/LoadBalanced-Istio-Graph-1000.PNG)
-**Phase 3 (Istio with Load Balancing):** JMeter Result for 1000 users 3 Replicas. 
+**Phase 3 (Istio with Load Balancing):** JMeter Result for 1000 users 3 Replicas.\
 Throughput: 8800.235/min 
 
 # Conclusions and Outcomes:

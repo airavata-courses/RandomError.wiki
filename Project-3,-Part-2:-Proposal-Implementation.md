@@ -91,15 +91,13 @@ Implementing Blue-Green deployment has reduced the problems faced by users due t
 Issue: https://github.com/airavata-courses/RandomError/issues/80
 
 #### Blue-Green Deployment: 
-1. Created Linkerd config files for Usermanagement and UI-API service.\
-Issue: https://github.com/airavata-courses/RandomError/issues/82
-https://github.com/airavata-courses/RandomError/commit/a2a6a6d5493ebf60b479cbb9599ede44b8bb2031
-https://github.com/airavata-courses/RandomError/commit/373264f6e1daf6e64304da9d864ec0bf0a67908e
-
+1. Created Linkerd config files for Usermanagement and UI-API service. <br/>
+Issue: https://github.com/airavata-courses/RandomError/issues/82 <br/>
+https://github.com/airavata-courses/RandomError/commit/a2a6a6d5493ebf60b479cbb9599ede44b8bb2031 <br/>
+https://github.com/airavata-courses/RandomError/commit/373264f6e1daf6e64304da9d864ec0bf0a67908e <br/>
 Issue: https://github.com/airavata-courses/RandomError/issues/85
 https://github.com/airavata-courses/RandomError/commit/5fa6331402db0e1b42930c862b71d6c0e2c7cb87
 https://github.com/airavata-courses/RandomError/commit/687e3d7e1e56d98bb85e94f163281ca0c50be2d6
-
 Issue: https://github.com/airavata-courses/RandomError/issues/89
 https://github.com/airavata-courses/RandomError/commit/ff0b2e6e79ee2d16c609f31a5755d4a574e73c1e
 https://github.com/airavata-courses/RandomError/commit/a22bad80e2ab861b9b61437a8868ada14ce4ba83

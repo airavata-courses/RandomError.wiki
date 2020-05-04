@@ -100,38 +100,39 @@ Git Commit: https://github.com/airavata-courses/RandomError/commit/68720bdbff5fd
 Issue: https://github.com/airavata-courses/RandomError/issues/79 
 Git Commit: https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
 
-#### Install namerctl
+#### Green/Blue Deployment using LinkerD
+1. Install namerctl
 Issue: https://github.com/airavata-courses/RandomError/issues/81
 
-#### Create YAML file for session-retrive service
+2. Create YAML file for session-retrive service
 Issue: https://github.com/airavata-courses/RandomError/issues/83
 Git Commit: https://github.com/airavata-courses/RandomError/commit/b2ef7b28c3e3779aaacc21763c38ca99acf91a8c
 
-#### Create YAML file for session-store service
+3. Create YAML file for session-store service
 Issue: https://github.com/airavata-courses/RandomError/issues/84
 Git Commit: https://github.com/airavata-courses/RandomError/commit/9afbf9bfb7bdbb66ce553430cbb75c331c926530
 
-#### Modified Jenkins file for LinkerD
+4. Modified Jenkins file for LinkerD
 Issue: https://github.com/airavata-courses/RandomError/issues/87
 Git Commit: https://github.com/airavata-courses/RandomError/commit/90fb0c83c783ddc6361fb31a6c33896e15ce32b7
 
-#### Update the Docker Compose file for LinkerD
+5. Update the Docker Compose file for LinkerD
 Issue: https://github.com/airavata-courses/RandomError/issues/90
 Git Commit: https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
 
-#### Create YAML file for Data retrieval microservice
+6. Create YAML file for Data retrieval microservice
 Issue: https://github.com/airavata-courses/RandomError/issues/100
 Git Commit: https://github.com/airavata-courses/RandomError/commit/a6d8bd5d4cf7759573475224fa309f292ae4ba22
 
-#### Create a YAML file for Data Modeling microservice
+7. Create a YAML file for Data Modeling microservice
 Issue: https://github.com/airavata-courses/RandomError/issues/101
 Git Commit: https://github.com/airavata-courses/RandomError/commit/41f7daa7c0c668b76017551fc4cead9ec9b1f59c
 
-#### Apply YAML files for LinkerD on kube master
+8. Apply YAML files for LinkerD on kube master
 Issue: https://github.com/airavata-courses/RandomError/issues/102
 Git Commit: https://github.com/airavata-courses/RandomError/commit/213b5ec4d4511efcdfb7a53303dd2779222c66fd
 
-#### Inject YAML files for LinkerD on kube master
+9. Inject YAML files for LinkerD on kube master
 Issue: https://github.com/airavata-courses/RandomError/issues/103
 Steps:
 kubectl get deploy/ui-api-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
@@ -147,17 +148,15 @@ kubectl get deploy/session-retrieve-deployment-l0.2 -o yaml | linkerd inject - \
 kubectl get deploy/usermanagement-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
 kubectl get deploy/usermanagement-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
 
-#### Install Control Plane for LinkerD on kube master
+10. Install Control Plane for LinkerD on kube master
 Issue: https://github.com/airavata-courses/RandomError/issues/104
 Steps: linkerd install config | kubectl apply -f -
 
-#### Install ConfigMap for LinkerD on kube master
+11. Install ConfigMap for LinkerD on kube master
 Issue: https://github.com/airavata-courses/RandomError/issues/105
 Git Commit: https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293
 Apply the YAML file on kube master
 Git Commit: https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
-
-
 
 ## Sairaj
 

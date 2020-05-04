@@ -162,7 +162,7 @@ Install Linkerd:
 Issue: https://github.com/airavata-courses/RandomError/issues/80
 Blue-Green Deployment:
 
-    Created Linkerd config files for Usermanagement and UI-API service.
+Created Linkerd config files for Usermanagement and UI-API service.
     Issue: https://github.com/airavata-courses/RandomError/issues/82
     https://github.com/airavata-courses/RandomError/commit/a2a6a6d5493ebf60b479cbb9599ede44b8bb2031
     https://github.com/airavata-courses/RandomError/commit/373264f6e1daf6e64304da9d864ec0bf0a67908e

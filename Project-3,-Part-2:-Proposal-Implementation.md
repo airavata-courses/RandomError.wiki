@@ -85,52 +85,81 @@ Implementing Blue-Green deployment has reduced the problems faced by users due t
 # Team Member Contributions:
 ## Bhakti
 
-## Sairaj:(saigaonk@iu.edu)
-### Tasks performed with git commits.: 
-#### Install Linkerd:
-Issue: https://github.com/airavata-courses/RandomError/issues/80
+#### Fixes on the existing bugs - 
+1. Session management unable to retrieve data
+Issue: https://github.com/airavata-courses/RandomError/issues/67
+Git commit: https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
+2. session service failing on kube master
+Issue: https://github.com/airavata-courses/RandomError/issues/74
+3. istio issue in session services
+Issue: https://github.com/airavata-courses/RandomError/issues/75
+4. Fix the database queries for retrieving session data
+Issue: https://github.com/airavata-courses/RandomError/issues/77
+Git Commit: https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
+5. Search History takes time to reflect
+Issue: https://github.com/airavata-courses/RandomError/issues/79 
+Git Commit: https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
 
-#### Blue-Green Deployment: 
-1. Created Linkerd config files for Usermanagement and UI-API service. <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/82 <br/>
-https://github.com/airavata-courses/RandomError/commit/a2a6a6d5493ebf60b479cbb9599ede44b8bb2031 <br/>
-https://github.com/airavata-courses/RandomError/commit/373264f6e1daf6e64304da9d864ec0bf0a67908e <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/85 <br/>
-https://github.com/airavata-courses/RandomError/commit/5fa6331402db0e1b42930c862b71d6c0e2c7cb87 <br/>
-https://github.com/airavata-courses/RandomError/commit/687e3d7e1e56d98bb85e94f163281ca0c50be2d6 <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/89 <br/>
-https://github.com/airavata-courses/RandomError/commit/ff0b2e6e79ee2d16c609f31a5755d4a574e73c1e <br/>
-https://github.com/airavata-courses/RandomError/commit/a22bad80e2ab861b9b61437a8868ada14ce4ba83 <br/>
-https://github.com/airavata-courses/RandomError/commit/8c7462c810f712dd72f0df68eb3c505ce89c7fcc <br/>
-https://github.com/airavata-courses/RandomError/commit/a11fba581462feae983ba88294da7119d7161db8 <br/>
+#### Install namerctl
+Issue: https://github.com/airavata-courses/RandomError/issues/81
 
-2. Deploy microservices on Kubernetes and Linkerd Injection.\
-Issue: https://github.com/airavata-courses/RandomError/issues/93 <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/94 <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/95 <br/>
-https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293 <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/66 <br/>
-https://github.com/airavata-courses/RandomError/commit/d87aa6709a80f9d59387c7ebce004f33aef20d0a <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/88 <br/>
+#### Create YAML file for session-retrive service
+Issue: https://github.com/airavata-courses/RandomError/issues/83
+Git Commit: https://github.com/airavata-courses/RandomError/commit/b2ef7b28c3e3779aaacc21763c38ca99acf91a8c
 
-3. JMeter Load Testing.<br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/86 <br/>
-https://github.com/airavata-courses/RandomError/commit/a5088424c3bd53561e4df8a295e6a205effc527c <br/>
-https://github.com/airavata-courses/RandomError/commit/4051e1ab4f996170de38773d8ef089f921d32845 <br/>
-https://github.com/airavata-courses/RandomError/commit/024615ce78a3c5479cc9e39c90391fb1f11fe8a9 <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/97 <br/>
-https://github.com/airavata-courses/RandomError/commit/2dd35d689530663fc7d44fb15fe1062aa9c23786 <br/>
-https://github.com/airavata-courses/RandomError/commit/d00ee9647bc7636bb1ec47038e9ba11af024fa1d <br/>
-https://github.com/airavata-courses/RandomError/commit/87a9df3cbf7e80ac91ca6d1ee80a89902f93fc1e <br/>
-https://github.com/airavata-courses/RandomError/commit/96234b3732f1a8b1062368f3f269f44fc9fc6190 <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/99 <br/>
-https://github.com/airavata-courses/RandomError/commit/cce8a0d0a02cfa8c18fd27eef0f9f16b44f765a6 <br/>
-https://github.com/airavata-courses/RandomError/commit/15452ec6b6b30f9bac1fa8cfaea9734e497cd890 <br/>
-https://github.com/airavata-courses/RandomError/commit/663ba8da6f98f57d6e384f46e1249a2dfc7d4804 <br/>
-Issue: https://github.com/airavata-courses/RandomError/issues/70 <br/>
+#### Create YAML file for session-store service
+Issue: https://github.com/airavata-courses/RandomError/issues/84
+Git Commit: https://github.com/airavata-courses/RandomError/commit/9afbf9bfb7bdbb66ce553430cbb75c331c926530
 
-4. Documentation.\
-Issue: https://github.com/airavata-courses/RandomError/issues/92
+#### Modified Jenkins file for LinkerD
+Issue: https://github.com/airavata-courses/RandomError/issues/87
+Git Commit: https://github.com/airavata-courses/RandomError/commit/90fb0c83c783ddc6361fb31a6c33896e15ce32b7
+
+#### Update the Docker Compose file for LinkerD
+Issue: https://github.com/airavata-courses/RandomError/issues/90
+Git Commit: https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
+
+#### Create YAML file for Data retrieval microservice
+Issue: https://github.com/airavata-courses/RandomError/issues/100
+Git Commit: https://github.com/airavata-courses/RandomError/commit/a6d8bd5d4cf7759573475224fa309f292ae4ba22
+
+#### Create a YAML file for Data Modeling microservice
+Issue: https://github.com/airavata-courses/RandomError/issues/101
+Git Commit: https://github.com/airavata-courses/RandomError/commit/41f7daa7c0c668b76017551fc4cead9ec9b1f59c
+
+#### Apply YAML files for LinkerD on kube master
+Issue: https://github.com/airavata-courses/RandomError/issues/102
+Git Commit: https://github.com/airavata-courses/RandomError/commit/213b5ec4d4511efcdfb7a53303dd2779222c66fd
+
+#### Inject YAML files for LinkerD on kube master
+Issue: https://github.com/airavata-courses/RandomError/issues/103
+Steps:
+kubectl get deploy/ui-api-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/ui-api-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/data-modeling-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/data-modeling-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/data-retrieval-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/data-retrieval-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/session-store-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/session-store-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/session-retrieve-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/session-retrieve-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/usermanagement-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/usermanagement-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
+
+#### Install Control Plane for LinkerD on kube master
+Issue: https://github.com/airavata-courses/RandomError/issues/104
+Steps: linkerd install config | kubectl apply -f -
+
+#### Install ConfigMap for LinkerD on kube master
+Issue: https://github.com/airavata-courses/RandomError/issues/105
+Git Commit: https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293
+Apply the YAML file on kube master
+Git Commit: https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
+
+
+
+## Sairaj
 
 ## Ashlesha Shinde:(adshinde@iu.edu)
 ### Tasks performed with git commits.: 
@@ -138,9 +167,7 @@ Issue: https://github.com/airavata-courses/RandomError/issues/92
 Issue: https://github.com/airavata-courses/RandomError/issues/72
 
 #### Blue-Green Deployment: 
-
 Issue: https://github.com/airavata-courses/RandomError/issues/45
-
 1. Created and set up a standard for versioning services deployments. 
 https://github.com/airavata-courses/RandomError/commit/c8697977c2f04e0d3016b17b02a796c2ee6e6931
 https://github.com/airavata-courses/RandomError/commit/d7633d9990eb057a616e4c274e0ef954c25ccdf6

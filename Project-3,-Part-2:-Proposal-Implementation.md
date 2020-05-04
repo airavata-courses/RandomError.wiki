@@ -86,43 +86,43 @@ Implementing Blue-Green deployment has reduced the problems faced by users due t
 ## Bhakti
 
 #### Fixes on the existing bugs - 
-1. Session management unable to retrieve data
+1. Session management unable to retrieve data<br/>
 https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
-2. session service failing on kube master
+2. session service failing on kube master<br/>
 Issue: https://github.com/airavata-courses/RandomError/issues/74
-3. istio issue in session services
+3. istio issue in session services<br/>
 Issue: https://github.com/airavata-courses/RandomError/issues/75
-4. Fix the database queries for retrieving session data
+4. Fix the database queries for retrieving session data<br/>
 https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
-5. Search History takes time to reflect
+5. Search History takes time to reflect<br/>
 https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
 
 #### Green/Blue Deployment using LinkerD
-1. Install namerctl
+1. Install namerctl<br/>
 kubectl apply -f https://raw.githubusercontent.com/joatmon08/k8s-services-bluegreen/master/linkerd/turquoise-namerd.yaml
 
-2. Create YAML file for session-retrive service
+2. Create YAML file for session-retrive service<br/>
 https://github.com/airavata-courses/RandomError/commit/b2ef7b28c3e3779aaacc21763c38ca99acf91a8c
 
-3. Create YAML file for session-store service
+3. Create YAML file for session-store service<br/>
 https://github.com/airavata-courses/RandomError/commit/9afbf9bfb7bdbb66ce553430cbb75c331c926530
 
-4. Modified Jenkins file for LinkerD
+4. Modified Jenkins file for LinkerD<br/>
 https://github.com/airavata-courses/RandomError/commit/90fb0c83c783ddc6361fb31a6c33896e15ce32b7
 
-5. Update the Docker Compose file for LinkerD
+5. Update the Docker Compose file for LinkerD<br/>
 https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
 
-6. Create YAML file for Data retrieval microservice
+6. Create YAML file for Data retrieval microservice<br/>
 https://github.com/airavata-courses/RandomError/commit/a6d8bd5d4cf7759573475224fa309f292ae4ba22
 
-7. Create a YAML file for Data Modeling microservice
+7. Create a YAML file for Data Modeling microservice<br/>
 https://github.com/airavata-courses/RandomError/commit/41f7daa7c0c668b76017551fc4cead9ec9b1f59c
 
-8. Apply YAML files for LinkerD on kube master
+8. Apply YAML files for LinkerD on kube master<br/>
 https://github.com/airavata-courses/RandomError/commit/213b5ec4d4511efcdfb7a53303dd2779222c66fd
 
-9. Inject YAML files for LinkerD on kube master
+9. Inject YAML files for LinkerD on kube master<br/>
 Steps:<br/>
 kubectl get deploy/ui-api-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
 kubectl get deploy/ui-api-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
@@ -140,7 +140,7 @@ kubectl get deploy/usermanagement-l0.2 -o yaml | linkerd inject - \ | kubectl ap
 10. Install Control Plane for LinkerD on kube master<br/>
 Steps: linkerd install config | kubectl apply -f -
 
-11. Install ConfigMap for LinkerD on kube master
+11. Install ConfigMap for LinkerD on kube master<br/>
 https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293<br/>
 Apply the YAML file on kube master<br/>
 https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1

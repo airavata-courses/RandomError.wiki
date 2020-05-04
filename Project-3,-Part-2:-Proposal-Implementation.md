@@ -87,76 +87,63 @@ Implementing Blue-Green deployment has reduced the problems faced by users due t
 
 #### Fixes on the existing bugs - 
 1. Session management unable to retrieve data
-Issue: https://github.com/airavata-courses/RandomError/issues/67
-Git commit: https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
+https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
 2. session service failing on kube master
 Issue: https://github.com/airavata-courses/RandomError/issues/74
 3. istio issue in session services
 Issue: https://github.com/airavata-courses/RandomError/issues/75
 4. Fix the database queries for retrieving session data
-Issue: https://github.com/airavata-courses/RandomError/issues/77
-Git Commit: https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
+https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
 5. Search History takes time to reflect
-Issue: https://github.com/airavata-courses/RandomError/issues/79 
-Git Commit: https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
+https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
 
 #### Green/Blue Deployment using LinkerD
 1. Install namerctl
-Issue: https://github.com/airavata-courses/RandomError/issues/81
+kubectl apply -f https://raw.githubusercontent.com/joatmon08/k8s-services-bluegreen/master/linkerd/turquoise-namerd.yaml
 
 2. Create YAML file for session-retrive service
-Issue: https://github.com/airavata-courses/RandomError/issues/83
-Git Commit: https://github.com/airavata-courses/RandomError/commit/b2ef7b28c3e3779aaacc21763c38ca99acf91a8c
+https://github.com/airavata-courses/RandomError/commit/b2ef7b28c3e3779aaacc21763c38ca99acf91a8c
 
 3. Create YAML file for session-store service
-Issue: https://github.com/airavata-courses/RandomError/issues/84
-Git Commit: https://github.com/airavata-courses/RandomError/commit/9afbf9bfb7bdbb66ce553430cbb75c331c926530
+https://github.com/airavata-courses/RandomError/commit/9afbf9bfb7bdbb66ce553430cbb75c331c926530
 
 4. Modified Jenkins file for LinkerD
-Issue: https://github.com/airavata-courses/RandomError/issues/87
-Git Commit: https://github.com/airavata-courses/RandomError/commit/90fb0c83c783ddc6361fb31a6c33896e15ce32b7
+https://github.com/airavata-courses/RandomError/commit/90fb0c83c783ddc6361fb31a6c33896e15ce32b7
 
 5. Update the Docker Compose file for LinkerD
-Issue: https://github.com/airavata-courses/RandomError/issues/90
-Git Commit: https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
+https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
 
 6. Create YAML file for Data retrieval microservice
-Issue: https://github.com/airavata-courses/RandomError/issues/100
-Git Commit: https://github.com/airavata-courses/RandomError/commit/a6d8bd5d4cf7759573475224fa309f292ae4ba22
+https://github.com/airavata-courses/RandomError/commit/a6d8bd5d4cf7759573475224fa309f292ae4ba22
 
 7. Create a YAML file for Data Modeling microservice
-Issue: https://github.com/airavata-courses/RandomError/issues/101
-Git Commit: https://github.com/airavata-courses/RandomError/commit/41f7daa7c0c668b76017551fc4cead9ec9b1f59c
+https://github.com/airavata-courses/RandomError/commit/41f7daa7c0c668b76017551fc4cead9ec9b1f59c
 
 8. Apply YAML files for LinkerD on kube master
-Issue: https://github.com/airavata-courses/RandomError/issues/102
-Git Commit: https://github.com/airavata-courses/RandomError/commit/213b5ec4d4511efcdfb7a53303dd2779222c66fd
+https://github.com/airavata-courses/RandomError/commit/213b5ec4d4511efcdfb7a53303dd2779222c66fd
 
 9. Inject YAML files for LinkerD on kube master
-Issue: https://github.com/airavata-courses/RandomError/issues/103
 Steps:
-kubectl get deploy/ui-api-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/ui-api-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/data-modeling-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/data-modeling-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/data-retrieval-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/data-retrieval-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/session-store-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/session-store-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/session-retrieve-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/session-retrieve-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/usermanagement-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -
-kubectl get deploy/usermanagement-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -
+kubectl get deploy/ui-api-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/ui-api-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/data-modeling-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/data-modeling-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/data-retrieval-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/data-retrieval-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/session-store-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/session-store-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/session-retrieve-deployment-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/session-retrieve-deployment-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/usermanagement-l0.1 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
+kubectl get deploy/usermanagement-l0.2 -o yaml | linkerd inject - \ | kubectl apply -f -<br/>
 
 10. Install Control Plane for LinkerD on kube master
-Issue: https://github.com/airavata-courses/RandomError/issues/104
 Steps: linkerd install config | kubectl apply -f -
 
 11. Install ConfigMap for LinkerD on kube master
-Issue: https://github.com/airavata-courses/RandomError/issues/105
-Git Commit: https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293
+https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293
 Apply the YAML file on kube master
-Git Commit: https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
+https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
 
 ## Sairaj
 

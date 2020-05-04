@@ -88,24 +88,31 @@ Implementing Blue-Green deployment has reduced the problems faced by users due t
 #### Fixes on the existing bugs - 
 1. Session management unable to retrieve data<br/>
 https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
+
 2. session service failing on kube master<br/>
 Issue: https://github.com/airavata-courses/RandomError/issues/74
+
 3. istio issue in session services<br/>
 Issue: https://github.com/airavata-courses/RandomError/issues/75
+
 4. Fix the database queries for retrieving session data<br/>
 https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
+
 5. Search History takes time to reflect<br/>
 https://github.com/airavata-courses/RandomError/commit/68720bdbff5fdd91069abae9b5d20dbb78d6c344
 
 #### Green/Blue Deployment using LinkerD
 1. Install namerctl<br/>
-kubectl apply -f https://raw.githubusercontent.com/joatmon08/k8s-services-bluegreen/master/linkerd/turquoise-namerd.yaml
+kubectl apply -f <br/>
+https://raw.githubusercontent.com/joatmon08/k8s-services-bluegreen/master/linkerd/turquoise-namerd.yaml
 
 2. Create YAML file for session-retrive service<br/>
-https://github.com/airavata-courses/RandomError/commit/b2ef7b28c3e3779aaacc21763c38ca99acf91a8c
+https://github.com/airavata-courses/RandomError/commit/b2ef7b28c3e3779aaacc21763c38ca99acf91a8c<br/>
+https://github.com/airavata-courses/RandomError/commit/4eec573b9e900519132c2468a141ee2aa5155262
 
 3. Create YAML file for session-store service<br/>
-https://github.com/airavata-courses/RandomError/commit/9afbf9bfb7bdbb66ce553430cbb75c331c926530
+https://github.com/airavata-courses/RandomError/commit/9afbf9bfb7bdbb66ce553430cbb75c331c926530<br/>
+https://github.com/airavata-courses/RandomError/commit/6ffe39ec4db7b03cb8d98c5539dc9d9131ea4b4c
 
 4. Modified Jenkins file for LinkerD<br/>
 https://github.com/airavata-courses/RandomError/commit/90fb0c83c783ddc6361fb31a6c33896e15ce32b7
@@ -114,10 +121,12 @@ https://github.com/airavata-courses/RandomError/commit/90fb0c83c783ddc6361fb31a6
 https://github.com/airavata-courses/RandomError/commit/b2b93286581b5da74ca0c9748c326cd7785e02c1
 
 6. Create YAML file for Data retrieval microservice<br/>
-https://github.com/airavata-courses/RandomError/commit/a6d8bd5d4cf7759573475224fa309f292ae4ba22
+https://github.com/airavata-courses/RandomError/commit/a6d8bd5d4cf7759573475224fa309f292ae4ba22<br/>
+https://github.com/airavata-courses/RandomError/commit/b2ef7b28c3e3779aaacc21763c38ca99acf91a8c
 
 7. Create a YAML file for Data Modeling microservice<br/>
-https://github.com/airavata-courses/RandomError/commit/41f7daa7c0c668b76017551fc4cead9ec9b1f59c
+https://github.com/airavata-courses/RandomError/commit/41f7daa7c0c668b76017551fc4cead9ec9b1f59c<br/>
+https://github.com/airavata-courses/RandomError/commit/91ce7d329aaa181ec7520ea1500f4a344e8c8d57
 
 8. Apply YAML files for LinkerD on kube master<br/>
 https://github.com/airavata-courses/RandomError/commit/213b5ec4d4511efcdfb7a53303dd2779222c66fd

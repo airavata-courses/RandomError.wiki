@@ -91,45 +91,45 @@ Implementing Blue-Green deployment has reduced the problems faced by users due t
 Issue: https://github.com/airavata-courses/RandomError/issues/80
 
 #### Blue-Green Deployment: 
-1. Created Linkerd config files for Usermanagement and UI-API service.
+1. Created Linkerd config files for Usermanagement and UI-API service.\
 Issue: https://github.com/airavata-courses/RandomError/issues/82
 https://github.com/airavata-courses/RandomError/commit/a2a6a6d5493ebf60b479cbb9599ede44b8bb2031
-https://github.com/airavata-courses/RandomError/commit/373264f6e1daf6e64304da9d864ec0bf0a67908e
+https://github.com/airavata-courses/RandomError/commit/373264f6e1daf6e64304da9d864ec0bf0a67908e\
 Issue: https://github.com/airavata-courses/RandomError/issues/85
 https://github.com/airavata-courses/RandomError/commit/5fa6331402db0e1b42930c862b71d6c0e2c7cb87
-https://github.com/airavata-courses/RandomError/commit/687e3d7e1e56d98bb85e94f163281ca0c50be2d6
+https://github.com/airavata-courses/RandomError/commit/687e3d7e1e56d98bb85e94f163281ca0c50be2d6\
 Issue: https://github.com/airavata-courses/RandomError/issues/89
 https://github.com/airavata-courses/RandomError/commit/ff0b2e6e79ee2d16c609f31a5755d4a574e73c1e
 https://github.com/airavata-courses/RandomError/commit/a22bad80e2ab861b9b61437a8868ada14ce4ba83
 https://github.com/airavata-courses/RandomError/commit/8c7462c810f712dd72f0df68eb3c505ce89c7fcc
 https://github.com/airavata-courses/RandomError/commit/a11fba581462feae983ba88294da7119d7161db8
 
-2. Deploy microservices on Kubernetes and Linkerd Injection.
-Issue: https://github.com/airavata-courses/RandomError/issues/93
-Issue: https://github.com/airavata-courses/RandomError/issues/94
-Issue: https://github.com/airavata-courses/RandomError/issues/95
-https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293
+2. Deploy microservices on Kubernetes and Linkerd Injection.\
+Issue: https://github.com/airavata-courses/RandomError/issues/93\
+Issue: https://github.com/airavata-courses/RandomError/issues/94\
+Issue: https://github.com/airavata-courses/RandomError/issues/95\
+https://github.com/airavata-courses/RandomError/commit/4bf392e336505f3d799091004e5867863be55293\
 Issue: https://github.com/airavata-courses/RandomError/issues/66
-https://github.com/airavata-courses/RandomError/commit/d87aa6709a80f9d59387c7ebce004f33aef20d0a
+https://github.com/airavata-courses/RandomError/commit/d87aa6709a80f9d59387c7ebce004f33aef20d0a\
 Issue: https://github.com/airavata-courses/RandomError/issues/88
 
-3. JMeter Load Testing.
+3. JMeter Load Testing.\
 Issue: https://github.com/airavata-courses/RandomError/issues/86
 https://github.com/airavata-courses/RandomError/commit/a5088424c3bd53561e4df8a295e6a205effc527c
 https://github.com/airavata-courses/RandomError/commit/4051e1ab4f996170de38773d8ef089f921d32845
-https://github.com/airavata-courses/RandomError/commit/024615ce78a3c5479cc9e39c90391fb1f11fe8a9
+https://github.com/airavata-courses/RandomError/commit/024615ce78a3c5479cc9e39c90391fb1f11fe8a9\
 Issue: https://github.com/airavata-courses/RandomError/issues/97
 https://github.com/airavata-courses/RandomError/commit/2dd35d689530663fc7d44fb15fe1062aa9c23786
 https://github.com/airavata-courses/RandomError/commit/d00ee9647bc7636bb1ec47038e9ba11af024fa1d
 https://github.com/airavata-courses/RandomError/commit/87a9df3cbf7e80ac91ca6d1ee80a89902f93fc1e
-https://github.com/airavata-courses/RandomError/commit/96234b3732f1a8b1062368f3f269f44fc9fc6190
+https://github.com/airavata-courses/RandomError/commit/96234b3732f1a8b1062368f3f269f44fc9fc6190\
 Issue: https://github.com/airavata-courses/RandomError/issues/99
 https://github.com/airavata-courses/RandomError/commit/cce8a0d0a02cfa8c18fd27eef0f9f16b44f765a6
 https://github.com/airavata-courses/RandomError/commit/15452ec6b6b30f9bac1fa8cfaea9734e497cd890
-https://github.com/airavata-courses/RandomError/commit/663ba8da6f98f57d6e384f46e1249a2dfc7d4804
+https://github.com/airavata-courses/RandomError/commit/663ba8da6f98f57d6e384f46e1249a2dfc7d4804\
 Issue: https://github.com/airavata-courses/RandomError/issues/70
 
-4. Documentation.
+4. Documentation.\
 Issue: https://github.com/airavata-courses/RandomError/issues/92
 
 ## Ashlesha Shinde:(adshinde@iu.edu)
